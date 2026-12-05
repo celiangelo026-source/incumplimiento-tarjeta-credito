@@ -1,0 +1,44 @@
+flavors:
+  python_function:
+    cloudpickle_version: 3.1.3
+    code: null
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pyfunc.model
+    python_model: python_model.pkl
+    python_version: 3.13.18
+    streamable: false
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: null
+model_size_bytes: 189231
+model_uuid: 566dac655694454ba11e3f9cb8fedad0
+prompts: null
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "LIMIT_BAL", "required": true}, {"type": "long",
+    "name": "SEX", "required": true}, {"type": "long", "name": "EDUCATION", "required":
+    true}, {"type": "long", "name": "MARRIAGE", "required": true}, {"type": "long",
+    "name": "AGE", "required": true}, {"type": "long", "name": "PAY_0", "required":
+    true}, {"type": "long", "name": "PAY_2", "required": true}, {"type": "long", "name":
+    "PAY_3", "required": true}, {"type": "long", "name": "PAY_4", "required": true},
+    {"type": "long", "name": "PAY_5", "required": true}, {"type": "long", "name":
+    "PAY_6", "required": true}, {"type": "double", "name": "BILL_AMT1", "required":
+    true}, {"type": "double", "name": "BILL_AMT2", "required": true}, {"type": "double",
+    "name": "BILL_AMT3", "required": true}, {"type": "double", "name": "BILL_AMT4",
+    "required": true}, {"type": "double", "name": "BILL_AMT5", "required": true},
+    {"type": "double", "name": "BILL_AMT6", "required": true}, {"type": "double",
+    "name": "PAY_AMT1", "required": true}, {"type": "double", "name": "PAY_AMT2",
+    "required": true}, {"type": "double", "name": "PAY_AMT3", "required": true}, {"type":
+    "double", "name": "PAY_AMT4", "required": true}, {"type": "double", "name": "PAY_AMT5",
+    "required": true}, {"type": "double", "name": "PAY_AMT6", "required": true}]'
+  outputs: '[{"type": "double", "name": "puntaje_incumplimiento", "required": true},
+    {"type": "long", "name": "prediccion_incumplimiento", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-05 16:33:31.513187'
